@@ -1,0 +1,66 @@
+{
+  "arweave": {
+    "host": "arweave.net",
+    "port": 443,
+    "protocol": "https",
+    "timeout": 20000,
+    "logging": false,
+    "walletPath": null
+  },
+  "ao": {
+    "mu": null,
+    "cu": null,
+    "su": null
+  },
+  "agents": {
+    "research": {
+      "enabled": true,
+      "instances": 1,
+      "topics": [
+        "AI and Machine Learning",
+        "Blockchain Technology",
+        "Decentralized Computing",
+        "AO Computer Architecture", 
+        "Arweave and Permaweb",
+        "Autonomous Agents",
+        "Web3 and Decentralization"
+      ],
+      "interval": 3600000,
+      "ai": {
+        "provider": "mock",
+        "model": "llama3",
+        "temperature": 0.7,
+        "maxTokens": 1000,
+        "systemPrompt": "You are an autonomous research agent on the permaweb, focused on finding and analyzing cutting-edge information."
+      },
+      "agentConfig": {
+        "heartbeatInterval": 30000,
+        "persistInterval": 300000,
+        "maxMemory": 1000000
+      }
+    },
+    "trading": {
+      "enabled": false,
+      "instances": 0,
+      "pairs": ["AR/USD", "BTC/USD"],
+      "strategy": "conservative"
+    },
+    "curation": {
+      "enabled": false,
+      "instances": 0,
+      "sources": ["academic", "tech-news", "crypto-news"]
+    }
+  },
+  "system": {
+    "logLevel": "info",
+    "monitoring": {
+      "enabled": true,
+      "healthCheckInterval": 60000,
+      "statsInterval": 300000
+    },
+    "storage": {
+      "persistInterval": 300000,
+      "maxStateSize": 1000000
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "ao-ai-agents",
+  "version": "1.0.0",
+  "description": "Revolutionary AI agents that run forever on the permaweb using AO and Arweave",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "deploy": "node scripts/deploy.js",
+    "deploy:monitor": "node scripts/deploy.js monitor",
+    "deploy:status": "node scripts/deploy.js status",
+    "test": "node scripts/test.js",
+    "test:basic": "node scripts/test.js basic",
+    "test:research": "node scripts/test.js research",
+    "test:performance": "node scripts/test.js performance",
+    "config:create": "node -e \"import('./src/utils/config.js').then(c => c.createDefaultConfig())\""
+  },
+  "keywords": ["AO", "Arweave", "AI", "permaweb", "decentralized", "agents"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@permaweb/aoconnect": "^0.0.57",
+    "arweave": "^1.15.1"
+  },
+  "devDependencies": {}
+}
